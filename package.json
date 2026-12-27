@@ -1,0 +1,1 @@
+{"description":"One funny Monday excuse line, written to entry.txt.","license":"MIT","name":"monday-ate-my-alarm","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
